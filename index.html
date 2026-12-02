@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>English Course Tests</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <h1 id="page-title">Тесты по английскому языку</h1>
+      <div class="lang-switch">
+        <button id="lang-ru" class="lang-btn active">RU</button>
+        <button id="lang-tj" class="lang-btn">TJ</button>
+      </div>
+    </div>
+
+    <div id="setup-box" class="setup-box">
+      <label id="name-label" for="student-name">Имя ученика:</label>
+      <input type="text" id="student-name" placeholder="Введите имя и фамилию...">
+
+      <label id="block-label" for="block-select">Выберите блок:</label>
+      <select id="block-select">
+        <option value="block1">Block 1 — Basic English (Lessons 1–12)</option>
+        <option value="block2">Block 2 — Everyday English (Lessons 13–24)</option>
+        <option value="block3">Block 3 — Pre-Intermediate (Lessons 25–36)</option>
+        <option value="block4">Block 4 — Confident English (Lessons 37–48)</option>
+      </select>
+
+      <button id="start-btn" class="primary-btn">Начать тест</button>
+    </div>
+
+    <div id="quiz-area" class="hidden">
+      <div class="quiz-header">
+        <span id="student-badge"></span>
+        <span id="timer-box" class="timer-badge">⏳ 15:00</span>
+      </div>
+      <div id="questions-container"></div>
+      <button id="check-btn" class="primary-btn">Проверить ответы</button>
+    </div>
+
+    <div id="result-box" class="hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
